@@ -6,7 +6,7 @@
 
 ---
 
-**Status:** Paused (Instagram UI changes broke detection)
+**Status:** v2 rebuild in progress…
 
 ![Version](https://img.shields.io/badge/version-v1.1.0-blue)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
@@ -14,7 +14,7 @@
 
 > A Playwright-based browser automation tool for scanning, detecting, and managing Instagram messages through an existing Chrome session using the Chrome DevTools Protocol (CDP).
 
-Last updated: 2026-11-03
+Last updated: 2026-12-08
 
 ---
 
@@ -40,7 +40,7 @@ The project explores how modern JavaScript-based applications dynamically render
 
 Currently, Katharsis focuses on identifying messages, determining available actions, and safely automating message removal through Playwright.
 
-Katharsis currently supports:
+v1.1.0 supports:
 
 - Connecting to an existing Chrome browser session through CDP
 - Inspecting dynamically generated DOM structures
