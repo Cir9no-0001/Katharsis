@@ -6,7 +6,7 @@
 
 ---
 
-**Status:** v2 rebuild in progress…
+**Status:** v2 rebuild in progress. Instagram UI changes broke v1 detection. The last stable version is [v1.1.0](https://github.com/Cir9no-0001/Katharsis/releases/tag/v1.1.0).
 
 ![Version](https://img.shields.io/badge/version-v1.1.0-blue)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
@@ -40,7 +40,7 @@ The project explores how modern JavaScript-based applications dynamically render
 
 Currently, Katharsis focuses on identifying messages, determining available actions, and safely automating message removal through Playwright.
 
-v1.1.0 supports:
+**v1.1.0** supports:
 
 - Connecting to an existing Chrome browser session through CDP
 - Inspecting dynamically generated DOM structures
