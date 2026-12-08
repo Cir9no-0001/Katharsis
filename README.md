@@ -18,6 +18,18 @@ Last updated: 2026-11-03
 
 ---
 
+## Version History
+
+| Version | Description |
+|---|---|
+| v2.0.0 | Full rebuild in progress |
+| [v1.1.0](https://github.com/Cir9no-0001/Katharsis/releases/tag/v1.1.0) | Stable v1: crawl-up scan with fixed-step scrolling |
+| [v1.0.0](https://github.com/Cir9no-0001/Katharsis/tree/v1.0.0) | First crawl-up version, targeting the newest visible message |
+| [v0.5.0](https://github.com/Cir9no-0001/Katharsis/tree/v0.5.0) | Prototype: crawl-down scan, re-scanning the full page per deletion (O(n²)) |
+
+
+---
+
 # Project Overview
 
 ## What is this?
